@@ -49,11 +49,23 @@ What gets compiled:
             get
             {
                 PropertyInterceptorAttribute propertyInterceptorAttribute = new PropertyInterceptorAttribute();
-                string __var_0;
+
+                if(this.<SampleProperty>k_propertyinterceptioninfo == null)
+                {
+                    this.<SampleProperty>k_propertyinterceptioninfo = new PropertyInterceptionInfo(
+                        MethodBase.GetMethodFromHandle(methodof(SampleClass.get_SampleProperty()).MethodHandle, typeof(SampleClass).TypeHandle), 
+                        MethodBase.GetMethodFromHandle(methodof(SampleClass.set_SampleProperty(string)).MethodHandle, typeof(SampleClass).TypeHandle), 
+                        "SampleProperty", 
+                        typeof(string), 
+                        this, 
+                        null, 
+                        new Action<object>(this.<SampleProperty>m_setteraction));
+                }
+
                 try
                 {
                     propertyInterceptorAttribute.OnGet(this.<SampleProperty>k_propertyinterceptioninfo, this.<SampleProperty>k__BackingField);
-                    __var_0 = this.<SampleProperty>k__BackingField;
+                    return this.<SampleProperty>k__BackingField;
                 }
                 catch (Exception e)
                 {
@@ -64,11 +76,23 @@ What gets compiled:
                 {
                     propertyInterceptorAttribute.OnExit();
                 }
-                return __var_0;
             }
             private set
             {
                 PropertyInterceptorAttribute propertyInterceptorAttribute = new PropertyInterceptorAttribute();
+
+                if(this.<SampleProperty>k_propertyinterceptioninfo == null)
+                {
+                    this.<SampleProperty>k_propertyinterceptioninfo = new PropertyInterceptionInfo(
+                        MethodBase.GetMethodFromHandle(methodof(SampleClass.get_SampleProperty()).MethodHandle, typeof(SampleClass).TypeHandle), 
+                        MethodBase.GetMethodFromHandle(methodof(SampleClass.set_SampleProperty(string)).MethodHandle, typeof(SampleClass).TypeHandle), 
+                        "SampleProperty", 
+                        typeof(string), 
+                        this, 
+                        null, 
+                        new Action<object>(this.<SampleProperty>m_setteraction));
+                }
+
                 try
                 {
                     if (!propertyInterceptorAttribute.OnSet(this.<SampleProperty>k_propertyinterceptioninfo, this.<SampleProperty>k__BackingField, value))
@@ -88,18 +112,6 @@ What gets compiled:
             }
         }
 
-        public SampleClass()
-        {
-            this.<SampleProperty> k_propertyinterceptioninfo = new PropertyInterceptionInfo(
-                MethodBase.GetMethodFromHandle(methodof(SampleClass.get_SampleProperty()).MethodHandle, typeof(SampleClass).TypeHandle), 
-                MethodBase.GetMethodFromHandle(methodof(SampleClass.set_SampleProperty(string)).MethodHandle, typeof(SampleClass).TypeHandle), 
-                "SampleProperty", 
-                typeof(string), 
-                this, 
-                null, 
-                new Action<object>(this.<SampleProperty>m_setteraction));
-        }
-
         private void <SampleProperty>m_setteraction(object value)
         {
             this.<SampleProperty>k__BackingField = Convert.ToString(value);
@@ -116,23 +128,17 @@ This is whats gets compiled for the setter action:
 ```c#
     private void <Property>m_setteraction(object value)
     {
-        this.<Property>k__BackingField.TryDispose();
+        if (this.<Property>k__BackingField == null)
+        {
+            this.<Property>k__BackingField = new List<string>();
+        }
 
         if (value == null)
         {
-            this.<Property>k__BackingField = null;
-        }
-        else if (value is List<string>)
-        {
-            this.<Property>k__BackingField = (value as List<string>);
+            this.<Property>k__BackingField.Clear();
         }
         else
         {
-            if (this.<Property>k__BackingField == null)
-            {
-                this.<Property>k__BackingField = new List<string>();
-            }
-
             this.<Property>k__BackingField.AddRange((value as IEnumerable).Cast<string>());
         }
     }
