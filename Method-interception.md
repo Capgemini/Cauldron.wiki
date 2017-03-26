@@ -40,22 +40,13 @@ What gets compiled.
 ```c#
     public class SampleClass
     {
-        [DebuggerBrowsable(DebuggerBrowsableState.Never)]
-        private MethodBase <SampleMethod>k_methodbase0;
-
         public void SampleMethod()
         {
-            if (this.<SampleMethod>k_methodbase0 == null)
-            {
-                this.<SampleMethod>k_methodbase0 = MethodBase.GetMethodFromHandle(methodof(SampleClass.SampleMethod()).MethodHandle, typeof(SampleClass).TypeHandle);
-            }
-
-            object[] values = new object[0];
             InterceptorAttribute interceptorAttribute = new InterceptorAttribute("Any valid attribute parameter types");
 
             try
             {
-                interceptorAttribute.OnEnter(typeof(SampleClass), this, this.<SampleMethod>k_methodbase0, values);
+                interceptorAttribute.OnEnter(typeof(SampleClass), this, MethodBase.GetMethodFromHandle(methodof(SampleClass.SampleMethod()).MethodHandle, typeof(SampleClass).TypeHandle), new object[0]);
                 Debug.WriteLine("Blablablablablabla");
             }
             catch (Exception e)
