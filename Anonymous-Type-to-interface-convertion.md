@@ -1,5 +1,5 @@
 In some special cases (e.g. unit tests) it may be required to convert an anonymous type to a type that implements a certain interface. The _CreateObject<T>(object)_ extension (**Cauldron.Activator**) offers this functionality.<br/>
-To achieve this a new type is weaved into your assembly.<br/>
+To achieve this a new type is weaved into your assembly.<br/><br/>
 Example:
 ```c#
     private static void Main(string[] args)
@@ -12,29 +12,30 @@ What gets compiled:
 ```c#
     private static void Main(string[] args)
     {
-        ISampleInterface sample = Program.<>anon_assign_2(new
+        ISampleInterface sample = Program.<1>f__Anon_Assign(new
         {
             Index = 0,
             Name = "Hello"
         });
         Console.WriteLine(sample.Name);
     }
-
-    private static ISampleInterface<>anon_assign_2(<>f__AnonymousType0<int, string> <>f__AnonymousType)
+    
+    [EditorBrowsable(EditorBrowsableState.Never)]
+    private static <>f__ISampleInterface_Cauldron_AnonymousType1 <1>f__Anon_Assign(<>f__AnonymousType0<int, string> <>f__AnonymousType)
     {
-        return new <ISampleInterface> Cauldron_AnonymousType01
+        return new <>f__ISampleInterface_Cauldron_AnonymousType1
         {
             Index = <>f__AnonymousType.Index,
-			Name = <>f__AnonymousType.Name
+            Name = <>f__AnonymousType.Name
 
-        } as ISampleInterface;
+        };
     }
 ```
 The created type:
 ```c#
 [EditorBrowsable(EditorBrowsableState.Never)]
 [Serializable]
-public sealed class <ISampleInterface>Cauldron_AnonymousType01 : ISampleInterface
+public sealed class <>f__ISampleInterface_Cauldron_AnonymousType1 : ISampleInterface
 {
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	private int <Index>k_BackingField;
