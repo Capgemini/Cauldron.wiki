@@ -1,10 +1,21 @@
 # Welcome to the Cauldron wiki!
 ![Cauldron Logo](https://raw.githubusercontent.com/Capgemini/Cauldron/master/cauldron2.png)
 
-# Interception
+# Cauldron.Interception.Fody
+A Fody add-in that provides basic interception of methods, properties and fields.<br/>
+The following weaver are available
 - [Method Interception](https://github.com/Capgemini/Cauldron/wiki/Method-interception)
 - [Property Interception](https://github.com/Capgemini/Cauldron/wiki/Property-interception)
 - [Field Interception](https://github.com/Capgemini/Cauldron/wiki/Field-interception)
+- [Timed Cache](https://github.com/Capgemini/Cauldron/wiki/TimedCache-interceptor)
+- [CreateInstance](https://github.com/Capgemini/Cauldron/wiki/createinstance)
+
+# Cauldron.Activator
+The activator is a simple and extensible dependency injection framework. It is based on attributes and does not require any configuration files for configuration. It also supports using static methods as component constructor.
+- [Inject Attribute](https://github.com/Capgemini/Cauldron/wiki/inject-attribute)
+- [Component Attribute](https://github.com/Capgemini/Cauldron/wiki/component-attribute)
+- [ComponentConstructor Attribute](https://github.com/Capgemini/Cauldron/wiki/componentconstructor-attribute)
+- [Factory](https://github.com/Capgemini/Cauldron/wiki/factory)
 
 # Localization
 - [Localization](https://github.com/Capgemini/Cauldron/wiki/Localization)
