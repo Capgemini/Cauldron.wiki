@@ -19,7 +19,7 @@ GetData(null, null); // 1
 GetData(null, 20); // 2
 GetData(20, null); // 3
 ```
-Call 2 and 3 will generate a different key.
+Call 2 and 3 will generate a different keys.
 
 ### Usage Example
 ```cs
