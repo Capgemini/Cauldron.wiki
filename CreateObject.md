@@ -28,4 +28,18 @@ private GeneratedTypeThatImplementsIAddressData Assign(TheAnonymousType anon)
     };
 }
 ```
+Your original implementation will be modified like the following:
+```cs
+public IAddressData GetAddress(IUser user)
+{
+   var data = Factory.Create<IDatabase>().GetAddress(user.UserId);
+   return Assign(new {
+       UserId = user.UserId,
+       Country = GetCountryName(data.CountryCode),
+       Street = $"{data.Street} {data.StreetNumber}",
+       ZipCode = data.ZipCode.ToString(),
+       Name = user.Fullname
+   });
+}
+```
  
