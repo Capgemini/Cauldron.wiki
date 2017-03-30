@@ -8,7 +8,7 @@ The following weaver are available
 - [Property Interception](https://github.com/Capgemini/Cauldron/wiki/Property-interception)
 - [Field Interception](https://github.com/Capgemini/Cauldron/wiki/Field-interception)
 - [Timed Cache](https://github.com/Capgemini/Cauldron/wiki/TimedCache-interceptor)
-- [CreateInstance](https://github.com/Capgemini/Cauldron/wiki/createinstance)
+- [CreateObject](https://github.com/Capgemini/Cauldron/wiki/createobject)
 
 # Cauldron.Activator
 The activator is a simple and extensible dependency injection framework. It is based on attributes and does not require any configuration files for configuration. It also supports static methods as component constructor.
