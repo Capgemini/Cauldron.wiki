@@ -16,5 +16,16 @@ public IAddressData GetAddress(IUser user)
 ```
 The weaver will create a new public type that implements _IAddressData_ and it will also add a new method to your class that assigns the value of the anonymous type to the public type.
 ```cs
+private GeneratedTypeThatImplementsIAddressData Assign(TheAnonymousType anon)
+{
+    return new GeneratedTypeThatImplementsIAddressData
+    {
+        UserId = anon.UserId,
+        Country = anon.Country,
+        Street = anon.Street,
+        ZipCode = anon.ZipCode,
+        Name = anon.Name
+    };
+}
 ```
  
