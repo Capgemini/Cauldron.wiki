@@ -46,4 +46,4 @@ public IEnumerable<int> GetEverything()
 ### Known issues
 - It does not work on methods that returns void and Task
 - It does not work on async methods without the async keyword
-- Unable to cook coffee
+- Unable to dig for gold
