@@ -1,5 +1,7 @@
 #### Application Resources
 #### Dependency Injection
+- [Component Configuration](https://github.com/Capgemini/Cauldron/wiki/component-attribute)
+- [Injection](https://github.com/Capgemini/Cauldron/wiki/inject-attribute)
 #### MVVM Navigation
 #### Interception
 - [Method Interception](https://github.com/Capgemini/Cauldron/wiki/Method-interception)
