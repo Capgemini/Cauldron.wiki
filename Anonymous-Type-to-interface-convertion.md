@@ -1,7 +1,7 @@
 In some special cases (e.g. unit tests) it may be required to convert an anonymous type to a type that implements a certain interface. The _CreateType<T>(object)_ extension (**Cauldron.Interception** Fody addins) offers this functionality.<br/>
 This also can be handy in situations where it is an overkill to create a new class.<br/>
 Lazy programmers will love this.</br>
-To achieve this a new type is weaved into your assembly.<br/><br/>
+To achieve this, a new type is weaved into your assembly.<br/><br/>
 ### Example 1
 ```c#
     private static void Main(string[] args)
