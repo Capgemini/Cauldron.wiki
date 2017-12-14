@@ -42,7 +42,7 @@ What gets compiled.
     {
         public void SampleMethod()
         {
-            InterceptorAttribute interceptorAttribute = new InterceptorAttribute("Any valid attribute parameter types");
+            var interceptorAttribute = new InterceptorAttribute("Any valid attribute parameter types");
 
             try
             {
