@@ -1,4 +1,4 @@
-There are 4 types of property interceptors; _IPropertyGetterInterceptor_, _IPropertySetterInterceptor_, _ILockablePropertyGetterInterceptor_ and _ILockablePropertySetterInterceptor_.<br/>
+There are 2 types of property interceptors; the __IPropertyGetterInterceptor__ and the __IPropertySetterInterceptor__.<br/>
 The setter and getter interceptors can be combined into one attribute if an interceptor is required to intercept both getter and setter. The property interceptor is only applicable to auto-properties.
 # Example
 A sample implementation of a getter and setter interceptor.
