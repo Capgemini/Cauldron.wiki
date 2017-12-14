@@ -7,6 +7,7 @@ The following weaver are available
 - [Method Interception](https://github.com/Capgemini/Cauldron/wiki/Method-interception)
 - [Property Interception](https://github.com/Capgemini/Cauldron/wiki/Property-interception)
 - [Field Interception](https://github.com/Capgemini/Cauldron/wiki/Field-interception)
+- [Constructor Interception](https://github.com/Capgemini/Cauldron/wiki/Contructor-interception)
 - [Timed Cache](https://github.com/Capgemini/Cauldron/wiki/TimedCache-interceptor)
 - [CreateType](https://github.com/Capgemini/Cauldron/wiki/Anonymous-Type-to-interface-convertion)
 - [ISyncRoot](https://github.com/Capgemini/Cauldron/wiki/SyncRoot)
