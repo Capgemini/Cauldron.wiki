@@ -1,5 +1,4 @@
-The __IMethodInterceptor__ interface provides three methods that resembles a try-catch-finally. A class that implements this interface must also inherit from the __Attribute__ class.
-For more information regarding the interface [click here](https://capgemini.github.io/Cauldron/netstandard/html/2c72a710-f4ec-4a97-47c5-b73b98c0ae39.htm) 
+The __[IMethodInterceptor](https://capgemini.github.io/Cauldron/netstandard/html/2c72a710-f4ec-4a97-47c5-b73b98c0ae39.htm)__ interface provides three methods that resembles a try-catch-finally. A class that implements this interface must also inherit from the __Attribute__ class.
 ## Example:
 The interceptor attribute implementation.
 ```c#
