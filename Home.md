@@ -21,6 +21,7 @@ The activator is a simple and dependency injection. It is based on attributes an
 
 # Localization
 - [Localization](https://github.com/Capgemini/Cauldron/wiki/Localization)
+- [Localization in WPF/XAML](https://github.com/Capgemini/Cauldron/wiki/Localization-wpf-xaml)
 
 # Parameter Parsing
 - [Parameter parsing in desktop application](https://github.com/Capgemini/Cauldron/wiki/Parameter-Parser)
