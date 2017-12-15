@@ -9,3 +9,4 @@ The [__Navigator__](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_X
 Examples: _View_MyViewModel, View_MainViewModel, View_SupplierSelectionViewModel_
 
 ## Navigator - SinglePage
+t.b.d.
