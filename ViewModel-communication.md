@@ -1,0 +1,1 @@
+![](https://raw.github.com/Capgemini/Cauldron/master/images/messagemanager.JPG)
