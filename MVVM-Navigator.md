@@ -1,3 +1,4 @@
+## Navigator
 ![](https://raw.github.com/Capgemini/Cauldron/master/images/navigator.JPG)
 The [__Navigator__](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_XAML_Navigation_Navigator.htm) handles the creation of new windows in a [non-single-page](https://capgemini.github.io/Cauldron/win32/html/P_Cauldron_XAML_ApplicationBase_IsSinglePage.htm) application. This also includes the creation of modal pop-up that can return results. A viewmodel that is meant to return result has to implement the [IDialogViewModel<TResult>](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_XAML_ViewModels_IDialogViewModel_1.htm) interface.
 <br/>
