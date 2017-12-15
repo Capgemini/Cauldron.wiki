@@ -43,6 +43,9 @@ public IEnumerable<int> GetEverything()
     ...
 }
 ```
+### Reseting the cache
+The cache can be reseted by invoking the __TimedCacheChangeMonitor.Clear()__ method.
+
 ### Known issues
 - It does not work on methods that returns void and Task
 - It does not work on async methods without the async keyword
