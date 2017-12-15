@@ -28,7 +28,7 @@ The activator is a simple and dependency injection. It is based on attributes an
 
 # MVVM
 - [Navigator](https://github.com/Capgemini/Cauldron/wiki/MVVM-Navigator)
-- [ViewModel Communication](https://github.com/Capgemini/Cauldron/wiki/ViewModel-communication/_edit)
+- [ViewModel Communication](https://github.com/Capgemini/Cauldron/wiki/ViewModel-communication)
 - [Interactivity](https://github.com/Capgemini/Cauldron/wiki/mvvm-interactivity)
 - [Validation](https://github.com/Capgemini/Cauldron/wiki/mvvm-validation)
 - [Navigator](https://github.com/Capgemini/Cauldron/wiki/mvvm-navigator-multiwindow)
