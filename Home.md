@@ -13,7 +13,7 @@ The following weaver are available
 - [ISyncRoot](https://github.com/Capgemini/Cauldron/wiki/SyncRoot)
 
 # Cauldron.Activator
-The activator is a simple and dependency injection. It is based on attributes and does not require any configuration files for configuration. It also supports static methods as component constructor.
+The activator is a simple dependency injection. It is based on attributes and does not require any configuration files for configuration. It also supports static methods as component constructor.
 - [Inject Attribute](https://github.com/Capgemini/Cauldron/wiki/inject-attribute)
 - [Component Attribute](https://github.com/Capgemini/Cauldron/wiki/component-attribute)
 - [ComponentConstructor Attribute](https://github.com/Capgemini/Cauldron/wiki/componentconstructor-attribute)
