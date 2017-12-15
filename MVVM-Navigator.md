@@ -10,10 +10,23 @@ Examples: _View_MyViewModel, View_MainViewModel, View_SupplierSelectionViewModel
 
 ## Usage example
 ```cs
-
+this.Navigator.NavigateAsync<MainViewModel>();
 ```
-## Sample project
+or
+```cs
+this.Navigator.NavigateAsync(typeof(MainViewModel));
+```
+or
+```cs
+this.Navigator.NavigateAsync(Assemblies.GetTypeFromName("MainViewModel"));
+```
+The navigator also accepts parameters:
+```cs
+this.Navigator.NavigateAsync<MainViewModel>("A parameter", 42);
+```
 
+## Sample project
+[Win32_WPF_Navigator.csproj](https://github.com/Capgemini/Cauldron/tree/master/Samples/Win32_WPF_ParameterPassing)
 # Navigator - SinglePage
 If the applciation's [__IsSinglePage__](https://capgemini.github.io/Cauldron/win32/html/P_Cauldron_XAML_ApplicationBase_IsSinglePage.htm) property is set to true, a more specialized navigator is used; the [__NavigatorSinglePage__](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_XAML_Navigation_NavigatorSinglePage.htm) class.
 <br/>
