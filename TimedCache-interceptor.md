@@ -44,7 +44,7 @@ public IEnumerable<int> GetEverything()
 }
 ```
 ### Reseting the cache
-The cache can be reseted by invoking the __TimedCacheChangeMonitor.Clear()__ method.
+The cache can be reseted by invoking the [__TimedCacheChangeMonitor.Clear()__](https://capgemini.github.io/Cauldron/win32/html/M_Cauldron_Core_Interceptors_TimedCacheChangeMonitor_Clear.htm) method.
 
 ### Known issues
 - It does not work on methods that returns void and Task
