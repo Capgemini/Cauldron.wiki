@@ -17,4 +17,4 @@ Examples: _View_MyViewModel, View_MainViewModel, View_SupplierSelectionViewModel
 # Navigator - SinglePage
 If the applciation's [__IsSinglePage__](https://capgemini.github.io/Cauldron/win32/html/P_Cauldron_XAML_ApplicationBase_IsSinglePage.htm) property is set to true, a more specialized navigator is used; the [__NavigatorSinglePage__](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_XAML_Navigation_NavigatorSinglePage.htm) class.
 <br/>
-The navigator will be interacting with the [__NavigationFrame__](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_XAML_Controls_NavigationFrame.htm) to handle the viewmodels. If a new viewmodel is loaded the previous viewmodel is destroyed, but its type and call arguments are cache. 
+The navigator will be interacting with the [__NavigationFrame__](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_XAML_Controls_NavigationFrame.htm) to handle the viewmodels. If a new viewmodel is loaded the previous viewmodel is disposed, but its type and call arguments are cache. This will be used if the user wants to go back to the previous page.
