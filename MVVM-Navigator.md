@@ -7,3 +7,5 @@ The [__Navigator__](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_X
 * Naming Convention - The viewmodel has to have the ViewModel suffix, while the View has the View suffix.<br/>Examples: _MyViewModel -> MyView, MainViewModel -> MainView, SupplierSelectionViewModel -> SupplierSelectionView_
 * DataTemplate - The [__Navigator__](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_XAML_Navigation_Navigator.htm) uses the __[CauldronTemplateSelector](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_XAML_CauldronTemplateSelector.htm)__ to select the datatemplate for the viewmodel. The datatemplate key has to follow the following naming convention: View_[ViewModelName]<br/>
 Examples: _View_MyViewModel, View_MainViewModel, View_SupplierSelectionViewModel_
+
+## Navigator - SinglePage
