@@ -1,4 +1,4 @@
-## Navigator
+# Navigator
 ![](https://raw.github.com/Capgemini/Cauldron/master/images/navigator.JPG)
 The [__Navigator__](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_XAML_Navigation_Navigator.htm) handles the creation of new windows in a [non-single-page](https://capgemini.github.io/Cauldron/win32/html/P_Cauldron_XAML_ApplicationBase_IsSinglePage.htm) application. This also includes the creation of modal pop-up that can return results. A viewmodel that is meant to return result has to implement the [IDialogViewModel<TResult>](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_XAML_ViewModels_IDialogViewModel_1.htm) interface.
 <br/>
@@ -8,5 +8,13 @@ The [__Navigator__](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_X
 * DataTemplate - The [__Navigator__](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_XAML_Navigation_Navigator.htm) uses the __[CauldronTemplateSelector](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_XAML_CauldronTemplateSelector.htm)__ to select the datatemplate for the viewmodel. The datatemplate key has to follow the following naming convention: View_[ViewModelName]<br/>
 Examples: _View_MyViewModel, View_MainViewModel, View_SupplierSelectionViewModel_
 
-## Navigator - SinglePage
-t.b.d.
+## Usage example
+```cs
+
+```
+## Sample project
+
+# Navigator - SinglePage
+If the applciation's [__IsSinglePage__](https://capgemini.github.io/Cauldron/win32/html/P_Cauldron_XAML_ApplicationBase_IsSinglePage.htm) property is set to true, a more specialized navigator is used; the [__NavigatorSinglePage__](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_XAML_Navigation_NavigatorSinglePage.htm) class.
+<br/>
+The navigator will be interacting with the [__NavigationFrame__](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_XAML_Controls_NavigationFrame.htm) to handle the viewmodels. If a new viewmodel is loaded the previous viewmodel is destroyed, but its type and call arguments are cache. 
