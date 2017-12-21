@@ -14,7 +14,7 @@ The following weaver are available
 - [CreateType](https://github.com/Capgemini/Cauldron/wiki/Anonymous-Type-to-interface-convertion)
 - [ISyncRoot](https://github.com/Capgemini/Cauldron/wiki/SyncRoot)
 
-# Cauldron.Activator
+# Dependency Injection
 The activator is a simple and easy to use dependency injection. It is based on attributes and does not require any configuration files. It also supports static methods as component constructor.
 - [Inject Attribute](https://github.com/Capgemini/Cauldron/wiki/inject-attribute)
 - [Component Attribute](https://github.com/Capgemini/Cauldron/wiki/component-attribute)
