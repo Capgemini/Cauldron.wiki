@@ -5,7 +5,7 @@
 A Fody add-in that provides basic interception of methods, properties and fields.<br/>
 The interceptors can be used in NET45, but the weaver still requires an installed NET461. Since the weaver itself is not part of the project, this will not affect the project's target framework version.
 <br/>
-The following weaver are available
+The following weaver/interceptor are available
 - [Method Interception](https://github.com/Capgemini/Cauldron/wiki/Method-interception)
 - [Property Interception](https://github.com/Capgemini/Cauldron/wiki/Property-interception)
 - [Field Interception](https://github.com/Capgemini/Cauldron/wiki/Field-interception)
