@@ -1,7 +1,7 @@
 # Welcome to the Cauldron wiki!
 ![Cauldron Logo](https://raw.githubusercontent.com/Capgemini/Cauldron/master/cauldron2.png)
 
-# Cauldron.Interception.Fody
+# Interceptors (Interfaces and Implementations)
 A Fody add-in that provides basic interception of methods, properties and fields.<br/>
 The interceptors can be used in NET45, but the weaver still requires an installed NET461. Since the weaver itself is not part of the project, this will not affect the project's target framework version.
 <br/>
