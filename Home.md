@@ -6,13 +6,16 @@ A Fody add-in that provides basic interception of methods, properties and fields
 The interceptors can be used in NET45, but the weaver still requires an installed NET461. Since the weaver itself is not part of the project, this will not affect the project's target framework version.
 <br/>
 The following weaver/interceptor are available
+### Basic Interceptors
 - [Method Interception](https://github.com/Capgemini/Cauldron/wiki/Method-interception)
 - [Property Interception](https://github.com/Capgemini/Cauldron/wiki/Property-interception)
 - [Field Interception](https://github.com/Capgemini/Cauldron/wiki/Field-interception)
 - [Constructor Interception](https://github.com/Capgemini/Cauldron/wiki/Contructor-interception)
+### Basic Interceptor Extensions
+- [ISyncRoot](https://github.com/Capgemini/Cauldron/wiki/SyncRoot)
+### Specialized Interceptors
 - [Timed Cache](https://github.com/Capgemini/Cauldron/wiki/TimedCache-interceptor)
 - [CreateType](https://github.com/Capgemini/Cauldron/wiki/Anonymous-Type-to-interface-convertion)
-- [ISyncRoot](https://github.com/Capgemini/Cauldron/wiki/SyncRoot)
 
 # Dependency Injection
 The activator is a simple and easy to use dependency injection. It is based on attributes and does not require any configuration files. It also supports static methods as component constructor.
