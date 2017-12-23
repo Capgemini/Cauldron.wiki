@@ -14,9 +14,16 @@ The following weaver/interceptor are available
 ### Basic Interceptor Extensions
 - [DoNotInterceptAttribute](https://capgemini.github.io/Cauldron/netstandard/html/a322fa64-72b5-8f3b-529f-8ac501e3bf54.htm)
 - [ISyncRoot](https://capgemini.github.io/Cauldron/netstandard/html/c486a210-4712-1bab-f62e-40d5ed30d93a.htm)
+- [IPropertyInterceptorInitialize](https://capgemini.github.io/Cauldron/netstandard/html/0aba377f-eaa7-da22-794b-d19b55568f11.htm)
+- [AssignMethodAttribute]()
 ### Specialized Interceptors
-- [Timed Cache](https://github.com/Capgemini/Cauldron/wiki/TimedCache-interceptor)
 - [CreateType](https://capgemini.github.io/Cauldron/netstandard/html/4441cef1-cbbf-5d71-441c-44eedba795e4.htm)
+- [Timed Cache](https://github.com/Capgemini/Cauldron/wiki/TimedCache-interceptor)
+- [ExceptionLoggerAttribute]()
+- [ExceptionToEventLogAttribute]()
+- [ExecutionTimeAttribute]()
+- [PerformanceLoggerAttribute]()
+- [PropertyOnSetAttribute]()
 
 # Dependency Injection
 The activator is a simple and easy to use dependency injection. It is based on attributes and does not require any configuration files. It also supports static methods as component constructor.
