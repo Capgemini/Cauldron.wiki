@@ -19,6 +19,7 @@ The following weaver/interceptor are available
 ### Specialized Interceptors
 - [CreateType](https://capgemini.github.io/Cauldron/netstandard/html/4441cef1-cbbf-5d71-441c-44eedba795e4.htm)
 - [TimedCacheAttribute](https://github.com/Capgemini/Cauldron/wiki/TimedCache-interceptor)
+### Interceptor Implementations
 - [ExceptionLoggerAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Core_Interceptors_ExceptionLoggerAttribute.htm)
 - [ExceptionToEventLogAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Core_Interceptors_ExceptionToEventLogAttribute.htm)
 - [ExecutionTimeAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Core_Interceptors_ExecutionTimeAttribute.htm)
