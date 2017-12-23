@@ -7,15 +7,16 @@ The interceptors can be used in NET45, but the weaver still requires an installe
 <br/>
 The following weaver/interceptor are available
 ### Basic Interceptors
-- [Method Interception](https://github.com/Capgemini/Cauldron/wiki/Method-interception)
+- [Method Interception](https://capgemini.github.io/Cauldron/netstandard/html/2c72a710-f4ec-4a97-47c5-b73b98c0ae39.htm)
 - [Property Interception](https://github.com/Capgemini/Cauldron/wiki/Property-interception)
 - [Field Interception](https://github.com/Capgemini/Cauldron/wiki/Field-interception)
-- [Constructor Interception](https://github.com/Capgemini/Cauldron/wiki/Contructor-interception)
+- [Constructor Interception](https://capgemini.github.io/Cauldron/netstandard/html/953318c2-bf50-a4a6-5c6c-32bc25377add.htm)
 ### Basic Interceptor Extensions
-- [ISyncRoot](https://github.com/Capgemini/Cauldron/wiki/SyncRoot)
+- [DoNotInterceptAttribute](https://capgemini.github.io/Cauldron/netstandard/html/a322fa64-72b5-8f3b-529f-8ac501e3bf54.htm)
+- [ISyncRoot](https://capgemini.github.io/Cauldron/netstandard/html/c486a210-4712-1bab-f62e-40d5ed30d93a.htm)
 ### Specialized Interceptors
 - [Timed Cache](https://github.com/Capgemini/Cauldron/wiki/TimedCache-interceptor)
-- [CreateType](https://github.com/Capgemini/Cauldron/wiki/Anonymous-Type-to-interface-convertion)
+- [CreateType](https://capgemini.github.io/Cauldron/netstandard/html/4441cef1-cbbf-5d71-441c-44eedba795e4.htm)
 
 # Dependency Injection
 The activator is a simple and easy to use dependency injection. It is based on attributes and does not require any configuration files. It also supports static methods as component constructor.
