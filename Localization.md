@@ -1,5 +1,3 @@
-## Cauldron.Core
-## Cauldron.Localization
 The [__Locale__](https://capgemini.github.io/Cauldron/netstandard/html/7411bc80-9dbe-bcd6-e911-34e17772c83e.htm) class is a singleton dictionary that can be loaded with different translations from various sources. The source itself is required to implement the [__ILocalizationSource__](https://capgemini.github.io/Cauldron/netstandard/html/67150fdf-a518-e917-4e76-99acfd167cc3.htm) interface. The [__Locale__](https://capgemini.github.io/Cauldron/netstandard/html/7411bc80-9dbe-bcd6-e911-34e17772c83e.htm) class is also capable of converting numeric values to a readable string representation.<br/>long, int, ulong and uint are formatted using {0:#,#} format string. <br/>double, float and decimal are formatted using {0:#,#.00} format string. <br/>Enums are formatted to $"{value} - {name}".<br/>
 _Locale_ adds a char to the end of the string if it was unable to find the key in any of the sources. This char can be changed with the [MissingLocalizationIndicator](https://capgemini.github.io/Cauldron/netstandard/html/7f84e71a-b2ac-53de-1bd2-618cc1a5012b.htm) property.
 <br/>
