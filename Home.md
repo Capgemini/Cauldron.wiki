@@ -12,7 +12,7 @@ The following weaver/interceptor are available
 - [Field Interception](https://github.com/Capgemini/Cauldron/wiki/Field-interception)
 - [Constructor Interception](https://capgemini.github.io/Cauldron/netstandard/html/953318c2-bf50-a4a6-5c6c-32bc25377add.htm)
 ### Basic Interceptor Extensions
-- [DoNotInterceptAttribute](https://capgemini.github.io/Cauldron/netstandard/html/a322fa64-72b5-8f3b-529f-8ac501e3bf54.htm)
+- [InterceptionRuleAttribute](https://capgemini.github.io/Cauldron/netstandard/html/fb0cdc04-1908-30ec-9c97-87451ca8f510.htm)
 - [ISyncRoot](https://capgemini.github.io/Cauldron/netstandard/html/c486a210-4712-1bab-f62e-40d5ed30d93a.htm)
 - [IPropertyInterceptorInitialize](https://capgemini.github.io/Cauldron/netstandard/html/0aba377f-eaa7-da22-794b-d19b55568f11.htm)
 - [AssignMethodAttribute](https://capgemini.github.io/Cauldron/netstandard/html/28165181-e4d9-4288-323d-be75d01977f4.htm)
