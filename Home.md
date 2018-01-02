@@ -25,6 +25,7 @@ The following weaver/interceptor are available
 - [ExecutionTimeAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Core_Interceptors_ExecutionTimeAttribute.htm)
 - [PerformanceLoggerAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Core_Interceptors_PerformanceLoggerAttribute.htm)
 - [PropertyOnSetAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Core_Interceptors_PropertyOnSetAttribute.htm)
+- [RegistryAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Core_Interceptors_RegistryAttribute.htm)
 
 # Dependency Injection
 The activator is a simple and easy to use dependency injection. It is based on attributes and does not require any configuration files. It also supports static methods as component constructor.
