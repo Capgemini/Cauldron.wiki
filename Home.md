@@ -4,7 +4,7 @@
 # Articles
 [AOP - Method and property interception in C#](https://www.codeproject.com/Articles/1223461/AOP-Method-and-property-interception-in-Csharp)
 <br/>
-[Passing Parameters to a running application in WPF](https://www.codeproject.com/script/Articles/ArticleVersion.aspx?waid=254304&aid=1224031)
+[Passing Parameters to a running application in WPF](https://www.codeproject.com/Articles/1224031/Passing-Parameters-to-a-running-application-in-WPF)
 
 # Interceptors (Interfaces and Implementations)
 A Fody add-in that provides basic interception of methods, properties and fields.<br/>
