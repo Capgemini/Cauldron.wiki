@@ -13,6 +13,7 @@ The interceptors can be used in NET45, but the weaver still requires an installe
 The following weaver/interceptor are available
 ### Basic Interceptors
 - [Method Interception](https://capgemini.github.io/Cauldron/netstandard/html/2c72a710-f4ec-4a97-47c5-b73b98c0ae39.htm)
+- [Method Interception without try-catch-finally](https://capgemini.github.io/Cauldron/netstandard/html/a0d468a5-6abe-5c4c-73f8-f77dc0fc2c13.htm)
 - [Property Interception](https://github.com/Capgemini/Cauldron/wiki/Property-interception)
 - [Field Interception](https://github.com/Capgemini/Cauldron/wiki/Field-interception)
 - [Constructor Interception](https://capgemini.github.io/Cauldron/netstandard/html/953318c2-bf50-a4a6-5c6c-32bc25377add.htm)
