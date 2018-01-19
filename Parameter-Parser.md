@@ -81,7 +81,7 @@ The resulting array is:
     FoodCategoryAndPrice[2] // 66.90
 ```
 ### Implicit / Explicit convertion
-The parser uses the [Cauldron.Cores Convert extension method](https://Capgemini.github.io/Cauldron/desktop/html/M_Cauldron_Core_Extensions_ExtensionsConvertions_Convert_3.htm) which means that it will try to invoke the implicit or explicit operator if the proper parameters are found.<br/>
+The parser uses the [Cauldron.Cores Convert extension method](https://capgemini.github.io/Cauldron/netstandard/html/38e9bd50-eb99-d3ce-93c7-ace325603704.htm) which means that it will try to invoke the implicit or explicit operator if the proper parameters are found.<br/>
 Example:
 ```cs
     public sealed class FoodCategoryPrice
