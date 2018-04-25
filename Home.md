@@ -12,18 +12,18 @@ The interceptors can be used in NET45, but the weaver still requires an installe
 <br/>
 The following weaver/interceptor are available
 ### Basic Interceptors
-- [Method Interception](https://capgemini.github.io/Cauldron/netstandard/html/2c72a710-f4ec-4a97-47c5-b73b98c0ae39.htm)
-- [Method Interception without try-catch-finally](https://capgemini.github.io/Cauldron/netstandard/html/a0d468a5-6abe-5c4c-73f8-f77dc0fc2c13.htm)
+- [Method Interception](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_IMethodInterceptor.htm)
+- [Method Interception without try-catch-finally](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_ISimpleMethodInterceptor.htm
 - [Property Interception](https://github.com/Capgemini/Cauldron/wiki/Property-interception)
 - [Field Interception](https://github.com/Capgemini/Cauldron/wiki/Field-interception)
-- [Constructor Interception](https://capgemini.github.io/Cauldron/netstandard/html/953318c2-bf50-a4a6-5c6c-32bc25377add.htm)
+- [Constructor Interception](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_IConstructorInterceptor.htm)
 ### Basic Interceptor Extensions
-- [InterceptionRuleAttribute](https://capgemini.github.io/Cauldron/netstandard/html/fb0cdc04-1908-30ec-9c97-87451ca8f510.htm)
-- [ISyncRoot](https://capgemini.github.io/Cauldron/netstandard/html/c486a210-4712-1bab-f62e-40d5ed30d93a.htm)
-- [IPropertyInterceptorInitialize](https://capgemini.github.io/Cauldron/netstandard/html/0aba377f-eaa7-da22-794b-d19b55568f11.htm)
-- [AssignMethodAttribute](https://capgemini.github.io/Cauldron/netstandard/html/28165181-e4d9-4288-323d-be75d01977f4.htm)
+- [InterceptionRuleAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_InterceptionRuleAttribute.htm)
+- [ISyncRoot](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_ISyncRoot.htm)
+- [IPropertyInterceptorInitialize](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_IPropertyInterceptorInitialize.htm)
+- [AssignMethodAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_AssignMethodAttribute.htm)
 ### Specialized Interceptors
-- [CreateType](https://capgemini.github.io/Cauldron/netstandard/html/4441cef1-cbbf-5d71-441c-44eedba795e4.htm)
+- [CreateType](https://capgemini.github.io/Cauldron/win32/html/M_Cauldron_Interception_Extensions_CreateType__1.htm)
 - [TimedCacheAttribute](https://github.com/Capgemini/Cauldron/wiki/TimedCache-interceptor)
 ### Interceptor Implementations
 - [ExceptionLoggerAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Core_Interceptors_ExceptionLoggerAttribute.htm)
