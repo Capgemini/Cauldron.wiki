@@ -7,7 +7,7 @@
 [Passing Parameters to a running application in WPF](https://www.codeproject.com/Articles/1224031/Passing-Parameters-to-a-running-application-in-WPF)
 
 # FodyWeaver.xml Options
-- [Verbose attribute]()
+- [Verbose attribute](https://github.com/Capgemini/Cauldron/wiki/Verbose-Attribute)
 - [ReferenceCopyLocal attribute]()
 - [CustomInterceptors element]()
 
