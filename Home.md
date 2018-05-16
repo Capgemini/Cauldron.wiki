@@ -6,6 +6,11 @@
 <br/>
 [Passing Parameters to a running application in WPF](https://www.codeproject.com/Articles/1224031/Passing-Parameters-to-a-running-application-in-WPF)
 
+# FodyWeaver.xml Options
+- [Verbose attribute]()
+- [ReferenceCopyLocal attribute]()
+- [CustomInterceptors element]()
+
 # Interceptors (Interfaces and Implementations)
 A Fody add-in that provides basic interception of methods, properties and fields.<br/>
 The interceptors can be used in NET45, but the weaver still requires an installed NET461. Since the weaver itself is not part of the project, this will not affect the project's target framework version.
