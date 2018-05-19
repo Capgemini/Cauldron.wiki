@@ -24,6 +24,7 @@ The following weaver/interceptor are available
 - [Constructor Interception](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_IConstructorInterceptor.htm)
 ### Basic Interceptor Extensions
 - [InterceptionRuleAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_InterceptionRuleAttribute.htm)
+- [InterceptorOptionsAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_InterceptorOptionsAttribute.htm)
 - [ISyncRoot](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_ISyncRoot.htm)
 - [IPropertyInterceptorInitialize](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_IPropertyInterceptorInitialize.htm)
 - [AssignMethodAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_AssignMethodAttribute.htm)
