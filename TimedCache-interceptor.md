@@ -1,5 +1,5 @@
 The TimedCache interceptor can be used to cache a method's return value for a period of time. The time period can be defined directly in the attribute. The default time-span is 30 minutes.<br/>
-__The TimeCache interceptor is only available for the Desktop version of Cauldron.__
+__The TimeCache interceptor is only available for the Net45x and Net46x version of Cauldron.__
 ### Implementation
 The cache is implemented using the default [System.Runtime.Caching.MemoryCache](https://msdn.microsoft.com/en-us/library/system.runtime.caching.memorycache(v=vs.110).aspx) from the .NET Framework.
 ### Cache Key
