@@ -146,7 +146,7 @@ This is whats gets compiled for the setter action:
         else
         {
             var values = (value as IEnumerable).Cast<string>().ToArray();
-            for(int i=0; i < values.Length; i++
+            for(int i=0; i < values.Length; i++)
                  this.<Property>k__BackingField.Add(values[i]);
         }
     }
