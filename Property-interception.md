@@ -5,6 +5,7 @@ It is also possible to force the weaver to initialize the property interceptors 
 # Example
 A sample implementation of a getter and setter interceptor.
 ```c#
+    [InterceptorOptions(AlwaysCreateNewInstance = true)]
     [AttributeUsage(AttributeTargets.Property, AllowMultiple = false, Inherited = false)]
     public class InterceptorGetAttribute : Attribute, IPropertyGetterInterceptor, IPropertySetterInterceptor
     {
@@ -43,31 +44,34 @@ What gets compiled:
 ```c#
     public class SampleClass
     {
-        [DebuggerBrowsable(DebuggerBrowsableState.Never)]
-        private PropertyInterceptionInfo <SampleProperty>k_propertyinterceptioninfo;
+        [NonSerialized]
+        private PropertyInterceptionInfo propertyinterceptioninfo;
+
+        [CompilerGenerated]
+        private string sampleProperty;
 
         public string SampleProperty
         {
             get
             {
-                PropertyInterceptorAttribute propertyInterceptorAttribute = new PropertyInterceptorAttribute();
+                var propertyInterceptorAttribute = new PropertyInterceptorAttribute();
 
-                if(this.<SampleProperty>k_propertyinterceptioninfo == null)
+                if(this.propertyinterceptioninfo == null)
                 {
-                    this.<SampleProperty>k_propertyinterceptioninfo = new PropertyInterceptionInfo(
-                        MethodBase.GetMethodFromHandle(methodof(SampleClass.get_SampleProperty()).MethodHandle, typeof(SampleClass).TypeHandle), 
-                        MethodBase.GetMethodFromHandle(methodof(SampleClass.set_SampleProperty(string)).MethodHandle, typeof(SampleClass).TypeHandle), 
+                    this.propertyinterceptioninfo = new PropertyInterceptionInfo(
+                        methodof(get_SampleProperty), 
+                        methodof(set_SampleProperty), 
                         "SampleProperty", 
                         typeof(string), 
                         this, 
                         null, 
-                        new Action<object>(this.<SampleProperty>m_setteraction));
+                        new Action<object>(this.m_setteraction));
                 }
 
                 try
                 {
-                    propertyInterceptorAttribute.OnGet(this.<SampleProperty>k_propertyinterceptioninfo, this.<SampleProperty>k__BackingField);
-                    return this.<SampleProperty>k__BackingField;
+                    propertyInterceptorAttribute.OnGet(this.propertyinterceptioninfo, this.sampleProperty);
+                    return this.sampleProperty;
                 }
                 catch (Exception e)
                 {
@@ -83,23 +87,23 @@ What gets compiled:
             {
                 PropertyInterceptorAttribute propertyInterceptorAttribute = new PropertyInterceptorAttribute();
 
-                if(this.<SampleProperty>k_propertyinterceptioninfo == null)
+                if(this.propertyinterceptioninfo == null)
                 {
-                    this.<SampleProperty>k_propertyinterceptioninfo = new PropertyInterceptionInfo(
-                        MethodBase.GetMethodFromHandle(methodof(SampleClass.get_SampleProperty()).MethodHandle, typeof(SampleClass).TypeHandle), 
-                        MethodBase.GetMethodFromHandle(methodof(SampleClass.set_SampleProperty(string)).MethodHandle, typeof(SampleClass).TypeHandle), 
+                    this.propertyinterceptioninfo = new PropertyInterceptionInfo(
+                        methodof(get_SampleProperty), 
+                        methodof(set_SampleProperty), 
                         "SampleProperty", 
                         typeof(string), 
                         this, 
                         null, 
-                        new Action<object>(this.<SampleProperty>m_setteraction));
+                        new Action<object>(this.m_setteraction));
                 }
 
                 try
                 {
-                    if (!propertyInterceptorAttribute.OnSet(this.<SampleProperty>k_propertyinterceptioninfo, this.<SampleProperty>k__BackingField, value))
+                    if (!propertyInterceptorAttribute.OnSet(this.propertyinterceptioninfo, this.sampleProperty, value))
                     {
-                        this.<SampleProperty>k__BackingField = value;
+                        this.sampleProperty = value;
                     }
                 }
                 catch (Exception e)
@@ -114,9 +118,9 @@ What gets compiled:
             }
         }
 
-        private void <SampleProperty>m_setteraction(object value)
+        private void m_setteraction(object value)
         {
-            this.<SampleProperty>k__BackingField = Convert.ToString(value);
+            this.sampleProperty = Convert.ToString(value);
         }
     }
 ```
