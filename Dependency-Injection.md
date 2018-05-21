@@ -10,6 +10,7 @@ The dependency injection in Cauldron is very straight forward and was built with
 - Singletons
 - Transient
 - List injection
+- Hard coded conditions
 ## What it can't
 - Custom lifetime management
 - Open generic
