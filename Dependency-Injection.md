@@ -25,7 +25,7 @@ Avoiding calling injected objects from the constructor also lesser the probabili
 
 ## Configuration
 ### Registration
-The configuration is done by decorating the types with the [ComponentAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Activator_ComponentAttribute.htm).
+The registration is done by decorating the types with the [ComponentAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Activator_ComponentAttribute.htm).
 ```cs
     [Component(typeof(IStorePackage))]
     public class StorePackage : PackageBase, IStorePackage
