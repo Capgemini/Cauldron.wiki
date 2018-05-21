@@ -97,7 +97,7 @@ The injection itself will only happen if the property or field is used. That als
         private IEnumerable<IStoreItem> items;
     }
 ```
-In the above example a collection of store items is injected to a field. The implementation of each item would look like the following:
+In the above example injects a collection of store items to a field. The implementation of each item would look like the following:
 ```cs
     [Component(typeof(IStoreItem))]
     public class Cabbage : IStoreItem
@@ -166,7 +166,9 @@ Not implemented yet.
 
 ## Under the hood
 The Cauldron Activator is very fast. Not relying on reflection is the main reason for this (although it is able to as last resort). The trick is that information of all types that are decorated with the component attribute are hard coded into the assembly. These hard-coded classes has a "CreateInstance" method, which contains all constructor with the explicitly defined constructor on top.
+<br/>
 Example:
+<br/>
 If the class is defined like this:
 ```cs
     [Component(typeof(IStoreItem))]
@@ -190,7 +192,7 @@ The generated CreateInstance method will look like this:
 ```cs
 	public object CreateInstance(object[] array)
 	{
-		if (array.Length == 2 && array[0] is string && array[0] is int)
+		if (array.Length == 2 && array[0] is string && array[1] is int)
 		{
 			var result = new Carrot(array[0] as string, (int)array[1]);
 			Factory.OnObjectCreation(result, this);
