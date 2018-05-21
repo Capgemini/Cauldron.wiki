@@ -125,7 +125,7 @@ Besides from using the inject attribute, it is also possible to manually inject 
 ```
 
 ### Type selection / Type resolution
-If there are multiple types registered to a contract name the Cauldron Activator requires a type resolver. This is for example useful if you require different implementations for debug and release mode. The following example shows 2 very simple implementation of such a resolver:
+If there are multiple types registered to a contract name the Cauldron Activator requires a type resolver. The following example shows 2 very simple implementation of such a resolver:
 ```cs
     // Simpliest it can get
     Factory.Resolvers.Add("Super Store Package", typeof(StorePackage));
