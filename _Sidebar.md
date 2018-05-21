@@ -1,2 +1,2 @@
-- [Documentation 1](https://Capgemini.github.io/Cauldron/win32/)
-- [Documentation 2](https://capgemini.github.io/Cauldron/netstandard/html/3a2ae902-1f9e-4ec2-ad23-bb7f9bdd42b5.htm)
+- [Net 45x, 46x](https://Capgemini.github.io/Cauldron/win32/)
+- [NetStandard](https://capgemini.github.io/Cauldron/netstandard/html/3a2ae902-1f9e-4ec2-ad23-bb7f9bdd42b5.htm)
