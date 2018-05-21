@@ -22,29 +22,29 @@ The interceptors can be used in NET45, but the weaver still requires an installe
 <br/>
 The following weaver/interceptor are available as predefined nuget packages.
 
-### Basic Interceptors
+### Basic Interceptors [![NuGet](https://img.shields.io/nuget/v/Cauldron.BasicInterceptors.svg)](https://www.nuget.org/packages/Cauldron.BasicInterceptors/)
 - [Method Interception](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_IMethodInterceptor.htm)
 - [Method Interception without try-catch-finally](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_ISimpleMethodInterceptor.htm)
 - [Property Interception](https://github.com/Capgemini/Cauldron/wiki/Property-interception)
 - [Field Interception](https://github.com/Capgemini/Cauldron/wiki/Field-interception)
 - [Constructor Interception](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_IConstructorInterceptor.htm)
-### Basic Interceptor Extensions
+### Basic Interceptor Extensions [![NuGet](https://img.shields.io/nuget/v/Cauldron.BasicInterceptors.svg)](https://www.nuget.org/packages/Cauldron.BasicInterceptors/)
 - [InterceptionRuleAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_InterceptionRuleAttribute.htm)
 - [InterceptorOptionsAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_InterceptorOptionsAttribute.htm)
 - [ISyncRoot](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_ISyncRoot.htm)
 - [IPropertyInterceptorInitialize](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_IPropertyInterceptorInitialize.htm)
 - [AssignMethodAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_AssignMethodAttribute.htm)
 ### Specialized Interceptors
-- [CreateType](https://capgemini.github.io/Cauldron/win32/html/M_Cauldron_Interception_Extensions_CreateType__1.htm)
-- [TimedCacheAttribute](https://github.com/Capgemini/Cauldron/wiki/TimedCache-interceptor)
+- [CreateType](https://capgemini.github.io/Cauldron/win32/html/M_Cauldron_Interception_Extensions_CreateType__1.htm) [![NuGet](https://img.shields.io/nuget/v/Cauldron.BasicInterceptors.svg)](https://www.nuget.org/packages/Cauldron.BasicInterceptors/)
+- [TimedCacheAttribute](https://github.com/Capgemini/Cauldron/wiki/TimedCache-interceptor) [![NuGet](https://img.shields.io/nuget/v/Capgemini.Cauldron.Win32.Interceptors.svg)](https://www.nuget.org/packages/Capgemini.Cauldron.Win32.Interceptors/)
 ### Interceptor Implementations
-- [ExceptionLoggerAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Core_Interceptors_ExceptionLoggerAttribute.htm)
-- [ExceptionToEventLogAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Core_Interceptors_ExceptionToEventLogAttribute.htm)
-- [ExecutionTimeAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Core_Interceptors_ExecutionTimeAttribute.htm)
-- [PerformanceLoggerAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Core_Interceptors_PerformanceLoggerAttribute.htm)
-- [PropertyOnSetAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Core_Interceptors_PropertyOnSetAttribute.htm)
-- [RegistryAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Core_Interceptors_RegistryAttribute.htm)
-### Scripted Interceptors
+- [ExceptionLoggerAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Core_Interceptors_ExceptionLoggerAttribute.htm) [![NuGet](https://img.shields.io/nuget/v/Capgemini.Cauldron.Win32.Interceptors.svg)](https://www.nuget.org/packages/Capgemini.Cauldron.Win32.Interceptors/)
+- [ExceptionToEventLogAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Core_Interceptors_ExceptionToEventLogAttribute.htm) [![NuGet](https://img.shields.io/nuget/v/Capgemini.Cauldron.Win32.Interceptors.svg)](https://www.nuget.org/packages/Capgemini.Cauldron.Win32.Interceptors/)
+- [ExecutionTimeAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Core_Interceptors_ExecutionTimeAttribute.htm) [![NuGet](https://img.shields.io/nuget/v/Capgemini.Cauldron.Core.Interceptors.svg)](https://www.nuget.org/packages/Capgemini.Cauldron.Core.Interceptors/)
+- [PerformanceLoggerAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Core_Interceptors_PerformanceLoggerAttribute.htm) [![NuGet](https://img.shields.io/nuget/v/Capgemini.Cauldron.Win32.Interceptors.svg)](https://www.nuget.org/packages/Capgemini.Cauldron.Win32.Interceptors/)
+- [PropertyOnSetAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Core_Interceptors_PropertyOnSetAttribute.htm) [![NuGet](https://img.shields.io/nuget/v/Capgemini.Cauldron.Core.Interceptors.svg)](https://www.nuget.org/packages/Capgemini.Cauldron.Core.Interceptors/)
+- [RegistryAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Core_Interceptors_RegistryAttribute.htm) [![NuGet](https://img.shields.io/nuget/v/Capgemini.Cauldron.Win32.Interceptors.svg)](https://www.nuget.org/packages/Capgemini.Cauldron.Win32.Interceptors/)
+### Interceptors that are required by other packages
 - Activator interceptors
 - WPF interceptors
 - XAML/BAML resource interceptors
