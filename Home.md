@@ -50,7 +50,7 @@ The following weaver/interceptor are available as predefined nuget packages.
 - WPF interceptors
 - XAML/BAML resource interceptors
 
-# Dependency Injection
+# Dependency Injection https://www.nuget.org/packages/Capgemini.Cauldron.Activator/
 The activator is a simple and easy to use [dependency injection](https://github.com/Capgemini/Cauldron/wiki/Dependency-Injection). It is based on attributes and does not require any configuration files. It also supports static methods as component constructor.
 - [Inject Attribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Activator_InjectAttribute.htm)
 - [Component Attribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Activator_ComponentAttribute.htm)
