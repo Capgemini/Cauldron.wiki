@@ -12,10 +12,16 @@
 - [CustomInterceptors element](https://github.com/Capgemini/Cauldron/wiki/CustomInterceptors-Element)
 
 # Interceptors (Interfaces and Implementations)
-A Fody add-in that provides basic interception of methods, properties and fields.<br/>
+[Cauldron.Interception.Fody](https://www.nuget.org/packages/Cauldron.Interception.Fody/) is a Fody add-in that is itself using "scripts" to extend its features. This add-in rely heavily on [Cauldron.Cecilator](https://www.nuget.org/packages/Cauldron.Cecilator/) which is itself a wrapper of [Mono.Cecil](https://www.nuget.org/packages/Mono.Cecil/).
+<br/>
 The interceptors can be used in NET45, but the weaver still requires an installed NET461. Since the weaver itself is not part of the project, this will not affect the project's target framework version.
 <br/>
-The following weaver/interceptor are available
+[Cauldron.Interception.Fody](https://www.nuget.org/packages/Cauldron.Interception.Fody/) offers the following features:
+- [Assembly-wide attribute decoration](https://github.com/Capgemini/Cauldron/wiki/Assembly-wide-AttributeDecorator)
+- [Custom interceptors](https://github.com/Capgemini/Cauldron/wiki/CustomInterceptors)
+<br/>
+The following weaver/interceptor are available as predefined nuget packages.
+
 ### Basic Interceptors
 - [Method Interception](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_IMethodInterceptor.htm)
 - [Method Interception without try-catch-finally](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_ISimpleMethodInterceptor.htm)
@@ -44,11 +50,11 @@ The following weaver/interceptor are available
 - XAML/BAML resource interceptors
 
 # Dependency Injection
-The activator is a simple and easy to use dependency injection. It is based on attributes and does not require any configuration files. It also supports static methods as component constructor.
-- [Inject Attribute](https://github.com/Capgemini/Cauldron/wiki/inject-attribute)
-- [Component Attribute](https://github.com/Capgemini/Cauldron/wiki/component-attribute)
-- [ComponentConstructor Attribute](https://github.com/Capgemini/Cauldron/wiki/componentconstructor-attribute)
-- [Factory](https://github.com/Capgemini/Cauldron/wiki/factory)
+The activator is a simple and easy to use [dependency injection](https://github.com/Capgemini/Cauldron/wiki/DependencyInjection). It is based on attributes and does not require any configuration files. It also supports static methods as component constructor.
+- [Inject Attribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Activator_InjectAttribute.htm)
+- [Component Attribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Activator_ComponentAttribute.htm)
+- [ComponentConstructor Attribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Activator_ComponentConstructorAttribute.htm)
+- [Factory](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Activator_Factory.htm)
 
 # Localization
 - [Localization](https://github.com/Capgemini/Cauldron/wiki/Localization)
