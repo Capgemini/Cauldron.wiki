@@ -140,7 +140,7 @@ If there are multiple types registered to a contract name the Cauldron Activator
 #endif
     });
 ```
-The precompiler directives are just an example. The conditions can be anything else like a configuration entry from your ASP.NET _appsettings.json_.
+The precompiler directives are just examples. The conditions can be anything else like a configuration entry from your ASP.NET _appsettings.json_.
 <br/>
 <br/>
 The resolver can be also added using the [IFactoryExtension](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Activator_IFactoryExtension.htm) interface. The [Factory](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Activator_Factory.htm) loads all types that implements this interface during its initialization. This can come handy if you have a library that loads different implementations of a contract based on configuration. 
