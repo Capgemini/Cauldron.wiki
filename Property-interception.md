@@ -75,8 +75,8 @@ What gets compiled:
                 }
                 catch (Exception e)
                 {
-                    propertyInterceptorAttribute.OnException(e);
-                    throw;
+                    if(propertyInterceptorAttribute.OnException(e))
+                        throw;
                 }
                 finally
                 {
@@ -108,8 +108,8 @@ What gets compiled:
                 }
                 catch (Exception e)
                 {
-                    propertyInterceptorAttribute.OnException(e);
-                    throw;
+                    if(propertyInterceptorAttribute.OnException(e))
+                         throw;
                 }
                 finally
                 {
