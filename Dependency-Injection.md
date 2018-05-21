@@ -168,6 +168,14 @@ The resolver can be also added using the [IFactoryExtension](https://capgemini.g
 ### XML or Json configuration
 Not implemented yet.
 
+### Loading assemblies
+Loading additional assemblies during runtime (plugins, environment based...) does not trigger the Factory to load the component information from that particular assembly. To trigger the Factory, it is neccessary to add the loaded assembly using [Assemblies.AddAssembly](https://capgemini.github.io/Cauldron/win32/html/M_Cauldron_Core_Reflection_Assemblies_AddAssembly.htm) to the known assemblies collection.
+<br/>
+If you wish to load multiple assemblies at once from a defined folder, you can also use the [	
+Assemblies.LoadAssembly](https://capgemini.github.io/Cauldron/win32/html/M_Cauldron_Core_Reflection_Assemblies_LoadAssembly.htm) method.
+<br/>
+Both methods triggers the Factory to load the component information to its dictionary.
+
 ## Under the hood
 The Cauldron Activator is very fast. Not relying on reflection is the main reason for this (although it is able to as last resort). The trick is that information of all types that are decorated with the component attribute are hard coded into the assembly. These hard-coded classes has a "CreateInstance" method, which contains all constructor with the explicitly defined constructor on top.
 <br/>
