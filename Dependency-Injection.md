@@ -40,7 +40,7 @@ The component attribute can also define priority and lifetime of the component.
 <br/>
 It is also possible to register a type using [Factory.AddType](https://capgemini.github.io/Cauldron/win32/html/M_Cauldron_Activator_Factory_AddType.htm).
 ### Constructor
-Cauldron Activator will automatically use the matching constructor based on the passed parameters. It is however possible to define a default constructor. The default constructor can be a static method or a static property.
+Cauldron Activator will automatically use the matching constructor based on the passed parameters. It is however possible to define a default constructor. The default constructor can be also a static method or a static property.
 ```cs
     [Component("Super Store Package")]
     [Component(typeof(IStorePackage))]
