@@ -125,7 +125,7 @@ Besides from using the inject attribute, it is also possible to manually inject 
 ```
 
 ### Type selection / Type resolution
-If there are multiple types registered to a contract name the Cauldron Activator requires a type resolver. The following example shows 2 very simple implementation of such a resolver:
+If there are multiple types registered to a contract name the Cauldron Activator requires a type resolver. The following example shows 2 very simple implementation of such a resolver. 
 ```cs
     // Simpliest it can get
     Factory.Resolvers.Add("Super Store Package", typeof(StorePackage));
@@ -140,6 +140,9 @@ If there are multiple types registered to a contract name the Cauldron Activator
 #endif
     });
 ```
+The precompiler directives are just an example. The conditions can be anything else like a configuration entry from your ASP.NET _appsettings.json_.
+<br/>
+<br/>
 The resolver can be also added using the [IFactoryExtension](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Activator_IFactoryExtension.htm) interface. The [Factory](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Activator_Factory.htm) loads all types that implements this interface during its initialization.
 
 ```cs
