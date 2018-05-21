@@ -30,7 +30,7 @@ The registration is done by decorating the types with the [ComponentAttribute](h
     [Component(typeof(IStorePackage))]
     public class StorePackage : PackageBase, IStorePackage
 ```
-It is also possible to assign multiple contract names to the type.
+It is also possible to assign multiple contract names to the type. If both component attributes defines a singleton then both contract names will share a single instance.  
 ```cs
     [Component("Super Store Package")]
     [Component(typeof(IStorePackage))]
