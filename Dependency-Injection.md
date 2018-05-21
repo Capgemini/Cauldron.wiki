@@ -161,7 +161,55 @@ The resolver can be also added using the [IFactoryExtension](https://capgemini.g
         }
 ```
 
-
 ### XML or Json configuration
+Not implemented yet.
 
 ## Under the hood
+The Cauldron Activator is very fast and the main reason for this is that it does not rely on reflection (it is able to as last resort). The trick is that information of all types that are decorated with the component attribute are hard coded into the assembly. These hard-coded classes has a "CreateInstance" method, which contains all constructor with the explicitly defined constructor on top.
+Example:
+If the class is defined like this:
+```cs
+    [Component(typeof(IStoreItem))]
+    public class Carrot : IStoreItem
+    {
+        public Carrot()
+        {
+        }
+
+        public Carrot(string name)
+        {
+        }
+
+        [ComponentConstructor]
+        public Carrot(string name, int basePrice)
+        {
+        }
+    }
+```
+The generated CreateInstance method will look like this:
+```cs
+	public object CreateInstance(object[] array)
+	{
+		if (array.Length == 2 && array[0] is string && array[0] is int)
+		{
+			var result = new Carrot(array[0] as string, (int)array[1]);
+			Factory.OnObjectCreation(result, this);
+			return result;
+		}
+		if (array == null || array.Length == 0)
+		{
+			var result = new Carrot();
+			Factory.OnObjectCreation(result, this);
+			return result;
+		}
+		if (array.Length == 1 && array[0] is string)
+		{
+			var result = new Carrot(array[0] as string);
+			Factory.OnObjectCreation(result, this);
+			return result;
+		}
+		var resultUsingReflection = typeof(Dog).CreateInstance(array);
+		Factory.OnObjectCreation(resultUsingReflection, this);
+		return resultUsingReflection;
+	}
+```
