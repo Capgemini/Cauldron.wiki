@@ -45,6 +45,7 @@ The following weaver/interceptor are available as predefined nuget packages.
 - [PropertyOnSetAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Core_Interceptors_PropertyOnSetAttribute.htm) [![NuGet](https://img.shields.io/nuget/v/Capgemini.Cauldron.Core.Interceptors.svg)](https://www.nuget.org/packages/Capgemini.Cauldron.Core.Interceptors/)
 - [RegistryAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Core_Interceptors_RegistryAttribute.htm) [![NuGet](https://img.shields.io/nuget/v/Capgemini.Cauldron.Win32.Interceptors.svg)](https://www.nuget.org/packages/Capgemini.Cauldron.Win32.Interceptors/)
 ### Interceptors that are required by other packages
+- [RegisterChildrenAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_XAML_ViewModels_RegisterChildrenAttribute.htm)
 - Activator interceptors
 - WPF interceptors
 - XAML/BAML resource interceptors
