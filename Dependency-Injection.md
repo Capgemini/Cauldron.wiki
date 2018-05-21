@@ -93,11 +93,11 @@ The injection itself will only happen if the property or field is used. That als
         [Inject] // Property with injected value
         public IUserStuff UserStuff { get; }
 
-        [Inject] // Field with injected list of store items
+        [Inject] // Field with injected list of "store" items
         private IEnumerable<IStoreItem> items;
     }
 ```
-In the above example injects a collection of store items to a field. The implementation of each item would look like the following:
+The above example injects a collection of "store" items to a field. The implementation of each item would look like the following:
 ```cs
     [Component(typeof(IStoreItem))]
     public class Cabbage : IStoreItem
