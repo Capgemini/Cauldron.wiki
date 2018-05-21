@@ -2,7 +2,7 @@ There are 2 types of property interceptors; the __[IPropertyGetterInterceptor](h
 The setter and getter interceptors can be combined into one attribute if it is required to intercept both getter and setter. An interface that combines both interfaces also exists: __[IPropertyInterceptor](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_IPropertyInterceptor.htm)__.
 <br/>
 It is also possible to force the weaver to initialize the property interceptors on object construction. To enable this, the interceptor has to implement the __[IPropertyInterceptorInitialize](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_IPropertyInterceptorInitialize.htm)__ interface.
-# Example
+## Example
 A sample implementation of a getter and setter interceptor.
 ```c#
     [InterceptorOptions(AlwaysCreateNewInstance = true)]
@@ -151,3 +151,21 @@ This is whats gets compiled for the setter action:
         }
     }
 ```
+## Abstract properties
+Applying the property interceptor to an abstract property will result in all overriding properties implementing the interceptor.
+```c#
+    public abstract class SampleClassBase
+    {
+        [PropertyInterceptor]
+        public abstract string SampleProperty { get; }
+    }
+```
+The weaver will copy the interceptor to all property implementation.
+```c#
+    public class CoolClass : SampleClassBase
+    {
+        [PropertyInterceptor]
+        public override string SampleProperty { get; }
+    }
+```
+
