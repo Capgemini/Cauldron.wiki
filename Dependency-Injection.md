@@ -143,22 +143,23 @@ If there are multiple types registered to a contract name the Cauldron Activator
 The precompiler directives are just an example. The conditions can be anything else like a configuration entry from your ASP.NET _appsettings.json_.
 <br/>
 <br/>
-The resolver can be also added using the [IFactoryExtension](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Activator_IFactoryExtension.htm) interface. The [Factory](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Activator_Factory.htm) loads all types that implements this interface during its initialization.
+The resolver can be also added using the [IFactoryExtension](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Activator_IFactoryExtension.htm) interface. The [Factory](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Activator_Factory.htm) loads all types that implements this interface during its initialization. This can come handy if you have a library that loads different implementations of a contract based on configuration. 
 
 ```cs
         private static IFactoryTypeInfo storePackage;
 
         public void Initialize(IEnumerable<IFactoryTypeInfo> factoryInfoTypes)
         {
-            Factory.Resolvers.Add(typeof(IStorePackage), new Func<IFactoryTypeInfo>(() =>
+            Factory.Resolvers.Add(typeof(ILogging), new Func<IFactoryTypeInfo>(() =>
             {
                 if (storePackage != null)
                     return storePackage;
-#if DEBUG
-                storePackage = factoryInfoTypes.FirstOrDefault(x => x.Type == typeof(StorePackageMock));
-#else
-                storePackage = factoryInfoTypes.FirstOrDefault(x => x.Type == typeof(StorePackage));
-#endif
+                
+                if(Configuration["Logging:Type"] == "microsoft")
+                    storePackage = factoryInfoTypes.FirstOrDefault(x => x.Type == typeof(LoggerMicrosoftAzure));
+                else
+                    storePackage = factoryInfoTypes.FirstOrDefault(x => x.Type == typeof(LoggerAmazon));
+
                 return storePackage;
             });
         }
