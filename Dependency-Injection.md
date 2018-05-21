@@ -24,6 +24,7 @@ This is in most cases not a big deal for the Cauldron.Activator due to the fact 
 Avoiding calling injected objects from the constructor also lesser the probability of a circular reference.
 
 ## Configuration
+### Registration
 The configuration is done by decorating the types with the [ComponentAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Activator_ComponentAttribute.htm).
 ```cs
     [Component(typeof(IStorePackage))]
@@ -36,6 +37,8 @@ It is also possible to assign multiple contract names to the type.
     public class StorePackage : PackageBase, IStorePackage
 ```
 The component attribute can also define priority and lifetime of the component.
+<br/>
+It is also possible to register a type using [Factory.AddType](https://capgemini.github.io/Cauldron/win32/html/M_Cauldron_Activator_Factory_AddType.htm).
 ### Constructor
 Cauldron Activator will automatically use the matching constructor based on the passed parameters. It is however possible to define a default constructor. The default constructor can be a static method or a static property.
 ```cs
@@ -87,12 +90,42 @@ The inject attribute can used to decorate a property or a private field. The inj
             }
         }
 
-        [Inject]
+        [Inject] // Property with injected value
         public IUserStuff UserStuff { get; }
+
+        [Inject] // Field with injected list of store items
+        private IEnumerable<IStoreItem> items;
+    }
+```
+In the above example a collection of store items is injected to a field. The implementation of each item would look like the following:
+```cs
+    [Component(typeof(IStoreItem))]
+    public class Cabbage : IStoreItem
+    {
+    }
+
+    [Component(typeof(IStoreItem))]
+    public class Carrot : IStoreItem
+    {
+    }
+```
+Internally the inject attribute uses [Factory.Create](https://capgemini.github.io/Cauldron/win32/html/M_Cauldron_Activator_Factory_Create_1.htm) or [Factory.CreateMany](https://capgemini.github.io/Cauldron/win32/html/M_Cauldron_Activator_Factory_CreateMany_1.htm) to inject the values.
+<br/>
+Besides from using the inject attribute, it is also possible to manually inject or directly interact with the instance without injecting.
+```cs
+    [Component(typeof(IStoreItem))]
+    public class Cabbage : IStoreItem
+    {
+         public void GetPrice(bool withTax)
+         {
+              var mojoPrice = Factory.Create<IPriceList>().BasePrices.GetMojo(this);
+              ...
+         }
     }
 ```
 
-### Ambiguous match / multiple implementation of a contract
+### Type selection
+
 
 ### XML or Json configuration
 
