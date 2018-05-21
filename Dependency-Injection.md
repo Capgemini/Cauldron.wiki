@@ -146,21 +146,21 @@ The precompiler directives are just an example. The conditions can be anything e
 The resolver can be also added using the [IFactoryExtension](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Activator_IFactoryExtension.htm) interface. The [Factory](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Activator_Factory.htm) loads all types that implements this interface during its initialization. This can come handy if you have a library that loads different implementations of a contract based on configuration. 
 
 ```cs
-        private static IFactoryTypeInfo storePackage;
+        private static IFactoryTypeInfo logger;
 
         public void Initialize(IEnumerable<IFactoryTypeInfo> factoryInfoTypes)
         {
             Factory.Resolvers.Add(typeof(ILogging), new Func<IFactoryTypeInfo>(() =>
             {
-                if (storePackage != null)
-                    return storePackage;
+                if (logger != null)
+                    return logger;
                 
-                if(Configuration["Logging:Type"] == "microsoft")
-                    storePackage = factoryInfoTypes.FirstOrDefault(x => x.Type == typeof(LoggerMicrosoftAzure));
+                if(Configuration["Logging:Type"] == "azure")
+                    logger = factoryInfoTypes.FirstOrDefault(x => x.Type == typeof(LoggerMicrosoftAzure));
                 else
-                    storePackage = factoryInfoTypes.FirstOrDefault(x => x.Type == typeof(LoggerAmazon));
+                    logger = factoryInfoTypes.FirstOrDefault(x => x.Type == typeof(LoggerAmazon));
 
-                return storePackage;
+                return logger;
             });
         }
 ```
