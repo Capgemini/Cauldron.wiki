@@ -74,9 +74,9 @@ It is also possible to define multiple default constructors.
 ```
 
 ### Injecting
-The injection can be using the [InjectAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Activator_InjectAttribute.htm) or any of the [Factory.Create](https://capgemini.github.io/Cauldron/win32/html/M_Cauldron_Activator_Factory_Create__1.htm) methods.
-<br/>
-The inject attribute can used to decorate a property or a private field. The injection itself will only happen if the property or field is used. That also means that property or field can be called during construction.
+The easiest way to inject an instance is by decorating a property or field with the [InjectAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Activator_InjectAttribute.htm).
+The injection itself will only happen if the property or field is used. That also means that property or field can be called during construction.
+
 ```cs
     [Component("Super Store Package")]
     [Component(typeof(IStorePackage))]
