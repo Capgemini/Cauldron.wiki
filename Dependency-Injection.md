@@ -165,7 +165,7 @@ The resolver can be also added using the [IFactoryExtension](https://capgemini.g
 Not implemented yet.
 
 ## Under the hood
-The Cauldron Activator is very fast and the main reason for this is that it does not rely on reflection (it is able to as last resort). The trick is that information of all types that are decorated with the component attribute are hard coded into the assembly. These hard-coded classes has a "CreateInstance" method, which contains all constructor with the explicitly defined constructor on top.
+The Cauldron Activator is very fast. Not relying on reflection is the main reason for this (although it is able to as last resort). The trick is that information of all types that are decorated with the component attribute are hard coded into the assembly. These hard-coded classes has a "CreateInstance" method, which contains all constructor with the explicitly defined constructor on top.
 Example:
 If the class is defined like this:
 ```cs
@@ -208,8 +208,9 @@ The generated CreateInstance method will look like this:
 			Factory.OnObjectCreation(result, this);
 			return result;
 		}
-		var resultUsingReflection = typeof(Dog).CreateInstance(array);
+		var resultUsingReflection = typeof(Carrot).CreateInstance(array);
 		Factory.OnObjectCreation(resultUsingReflection, this);
 		return resultUsingReflection;
 	}
 ```
+Using the contract name the factory looks-up in its dictionary for the associated CreateInstance method and invokes it. So the only bottle-neck is the dictionary itself.
