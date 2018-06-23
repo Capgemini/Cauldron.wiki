@@ -33,6 +33,7 @@ The following weaver/interceptor are available as predefined nuget packages.
 - [InterceptorOptionsAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_InterceptorOptionsAttribute.htm)
 - [ISyncRoot](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_ISyncRoot.htm)
 - [IPropertyInterceptorInitialize](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_IPropertyInterceptorInitialize.htm)
+- [IMethodInterceptorOnExit](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_IMethodInterceptorOnExit.htm)
 - [AssignMethodAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_AssignMethodAttribute.htm)
 ### Specialized Interceptors
 - [CreateType](https://capgemini.github.io/Cauldron/win32/html/M_Cauldron_Interception_Extensions_CreateType__1.htm) [![NuGet](https://img.shields.io/nuget/v/Cauldron.BasicInterceptors.svg)](https://www.nuget.org/packages/Cauldron.BasicInterceptors/)
