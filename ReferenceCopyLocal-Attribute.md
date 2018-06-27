@@ -3,7 +3,7 @@ To exclude these references the "ReferenceCopyLocal" attibute can be set to fals
 The default value is true.
 
 Usage example:
-```
+```xml
 <Weavers>
   <Cauldron.Interception ReferenceCopyLocal="true" />
 </Weavers>

@@ -4,7 +4,7 @@ The setter and getter interceptors can be combined into one attribute if it is r
 It is also possible to force the weaver to initialize the property interceptors on object construction. To enable this, the interceptor has to implement the __[IPropertyInterceptorInitialize](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_IPropertyInterceptorInitialize.htm)__ interface.
 ## Example
 A sample implementation of a getter and setter interceptor.
-```c#
+```cs
     [InterceptorOptions(AlwaysCreateNewInstance = true)]
     [AttributeUsage(AttributeTargets.Property, AllowMultiple = false, Inherited = false)]
     public class InterceptorGetAttribute : Attribute, IPropertyGetterInterceptor, IPropertySetterInterceptor
@@ -33,7 +33,7 @@ A sample implementation of a getter and setter interceptor.
     }
 ```
 Your code:
-```c#
+```cs
     public class SampleClass
     {
         [PropertyInterceptor]
@@ -41,7 +41,7 @@ Your code:
     }
 ```
 What gets compiled:
-```c#
+```cs
     public class SampleClass
     {
         [NonSerialized]
@@ -126,12 +126,12 @@ What gets compiled:
 ```
 Types that implements the IEnumerable<> interface will also have a specialized implementation in the setter action method.<br/>
 For example in the case of the following:
-```c#
+```cs
     [PropertyInterceptor]
     public List<string> Property { get; set; }
 ```
 This is whats gets compiled for the setter action:
-```c#
+```cs
     private void <Property>m_setteraction(object value)
     {
         if (this.<Property>k__BackingField == null)
@@ -153,7 +153,7 @@ This is whats gets compiled for the setter action:
 ```
 ## Abstract properties
 Applying the property interceptor to an abstract property will result in all overriding properties implementing the interceptor.
-```c#
+```cs
     public abstract class SampleClassBase
     {
         [PropertyInterceptor]
@@ -161,7 +161,7 @@ Applying the property interceptor to an abstract property will result in all ove
     }
 ```
 The weaver will copy the interceptor to all property implementation.
-```c#
+```cs
     public class CoolClass : SampleClassBase
     {
         [PropertyInterceptor]

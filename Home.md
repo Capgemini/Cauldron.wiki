@@ -8,8 +8,10 @@
 
 # FodyWeaver.xml Options
 - [Verbose attribute](https://github.com/Capgemini/Cauldron/wiki/Verbose-Attribute)
-- [ReferenceCopyLocal attribute](https://github.com/Capgemini/Cauldron/wiki/ReferenceCopyLocal-Attribute)
-- [CustomInterceptors element](https://github.com/Capgemini/Cauldron/wiki/CustomInterceptors-Element)
+- [ReferenceCopyLocal](https://github.com/Capgemini/Cauldron/wiki/ReferenceCopyLocal-Attribute)
+- [CustomInterceptors](https://github.com/Capgemini/Cauldron/wiki/CustomInterceptors-Element)
+- [ExcludeAssemblies](https://github.com/Capgemini/Cauldron/wiki/ExcludeAssemblies-Element)
+- [OnlyIncludeAssemblies](https://github.com/Capgemini/Cauldron/wiki/OnlyIncludeAssemblies-Element)
 
 # Interceptors (Interfaces and Implementations)
 [Cauldron.Interception.Fody](https://www.nuget.org/packages/Cauldron.Interception.Fody/) is a Fody add-in that is itself using "scripts" to extend its features. This add-in rely heavily on [Cauldron.Cecilator](https://www.nuget.org/packages/Cauldron.Cecilator/) which is itself a wrapper of [Mono.Cecil](https://www.nuget.org/packages/Mono.Cecil/).
@@ -20,6 +22,7 @@ The interceptors can be used in NET45, but the weaver still requires an installe
 - [Assembly-wide attribute decoration](https://github.com/Capgemini/Cauldron/wiki/Assembly-wide-AttributeDecorator)
 - [Custom interceptors](https://github.com/Capgemini/Cauldron/wiki/CustomInterceptors)
 <br/>
+
 The following weaver/interceptor are available as predefined nuget packages.
 
 ### Basic Interceptors [![NuGet](https://img.shields.io/nuget/v/Cauldron.BasicInterceptors.svg)](https://www.nuget.org/packages/Cauldron.BasicInterceptors/)

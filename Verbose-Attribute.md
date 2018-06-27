@@ -2,7 +2,7 @@ Cauldron Interception has a very detailed log while weaving. The logging can be 
 
 Example:
 
-```
+```xml
 <Weavers VerifyAssembly="True">
   <Cauldron.Interception Verbose="false">
     <CustomInterceptors>

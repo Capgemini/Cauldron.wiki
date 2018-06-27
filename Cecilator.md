@@ -1,33 +1,33 @@
 Cecilator is a wrapper for Mono.Cecil that aims to make IL-weaving less painful and more productive with less code.
 <br/>
 For example if you want to weave a try-catch-finally handler in an existing method, you can code like this:
-```c#
+```cs
 method
-    .Code
+    .NewCoder()
         .Context(x =>
         {
             foreach (var item in attributeMethods)
-                x.Assign(item.Variable).NewObj(item.Method);
+                x.SetValue(item.Variable, y => y.NewObj(item.Method));
         })
         .Try(x =>
         {
             x.OriginalBody();
         })
-        .Catch(typeof(Exception), x =>
+        .Catch(BuilderTypes.Exception.BuilderType, (eCoder, e) =>
         {
-            x.Rethrow();
+            eCoder.Rethrow();
         })
         .Finally(x =>
         {
             foreach (var item in attributeMethods)
-                x.LoadLocalVariable(item.Variable).Call(item.OnExitMethod);
+                x.Load(item.Variable).Call(item.OnExitMethod);
         })
         .EndTry()
         .Return()
     .Replace();
 ```
 The produced IL-code looks like this
-```
+```as
 	// Method begins at RVA 0x3aac
 	// Code size 26 (0x1a)
 	.maxstack 1

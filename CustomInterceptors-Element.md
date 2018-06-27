@@ -5,7 +5,7 @@ Cauldron Interception default folder for its custom/scripted interceptors is the
 - The paths are interpreted as search pattern (see [Directory.GetFiles](https://msdn.microsoft.com/en-us/library/wz42302f(v=vs.110).aspx))
 
 Example:
-```
+```xml
 <Weavers VerifyAssembly="True">
   <Cauldron.Interception>
     <CustomInterceptors>
@@ -14,5 +14,10 @@ Example:
       D:\CoolInterceptors\*.csx
     </CustomInterceptors>
   </Cauldron.Interception>
+</Weavers>
+```
+```xml
+<Weavers VerifyAssembly="True">
+  <Cauldron.Interception CustomInterceptors="$(SolutionPath)MyInterceptors\Logger*.csx, $(SolutionPath)MyInterceptors\*.dll, D:\CoolInterceptors\*.csx"/>
 </Weavers>
 ```

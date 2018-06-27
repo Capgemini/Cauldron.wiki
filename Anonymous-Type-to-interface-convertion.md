@@ -3,7 +3,7 @@ This also can be handy in situations where it is an overkill to create a new cla
 Lazy programmers will love this.</br>
 To achieve this, a new type is weaved into your assembly.<br/><br/>
 ### Example 1
-```c#
+```cs
     private static void Main(string[] args)
     {
         var sample = new { Index = 0, Name = "Hello" }.CreateType<ISampleInterface>();
@@ -11,7 +11,7 @@ To achieve this, a new type is weaved into your assembly.<br/><br/>
     }
 ```
 What gets compiled:
-```c#
+```cs
     private static void Main(string[] args)
     {
         var sample = Assign(new
@@ -33,7 +33,7 @@ What gets compiled:
     }
 ```
 The created type:
-```c#
+```cs
 [EditorBrowsable(EditorBrowsableState.Never)]
 [Serializable]
 public sealed class SampleInterfaceCauldronAnonymousType : ISampleInterface
@@ -43,7 +43,7 @@ public sealed class SampleInterfaceCauldronAnonymousType : ISampleInterface
 }
 ```
 ### Example 2
-```c#
+```cs
 public IAddressData GetAddress(IUser user)
 {
    var data = Factory.Create<IDatabase>().GetAddress(user.UserId);
