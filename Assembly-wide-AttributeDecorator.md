@@ -6,7 +6,7 @@ To enable this feature you have to add a json file to the root folder of your pr
 <br/>
 It is also possible to have multiple json files with different configuration in the folder.
 ## The json file
-```json
+```js
 [
   {
     // If true, the decorators decribed in decorator
