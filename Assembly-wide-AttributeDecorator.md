@@ -82,7 +82,7 @@ It is also possible to have multiple json files with different configuration in 
             // Only includes methods that returns the following type.
             // Default is empty. Empty means no return type filter.
             // To filter void methods, use System.Void.
-            "return-types-name": "",
+            "return-types-name": null,
             // Only includes methods that matches the parameters list types.
             // Default is false.
             "parameter-match": true,
@@ -117,8 +117,8 @@ It is also possible to have multiple json files with different configuration in 
             // Default is "*".
             "name": "*", 
             // Only includes properties with type name.
-            // Default is empty. Empty means no return type filter.
-            "return-types-name": ""
+            // Default is null. Empty means no return type filter.
+            "return-types-name": [ "System.String" ]
         }
       }
     ]
