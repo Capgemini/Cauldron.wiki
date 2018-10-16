@@ -39,7 +39,7 @@ The following weaver/interceptor are available as predefined nuget packages.
 - [IMethodInterceptorOnExit](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_IMethodInterceptorOnExit.htm)
 - [AssignMethodAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Interception_AssignMethodAttribute.htm)
 ### Specialized Interceptors
-- [CreateType](https://capgemini.github.io/Cauldron/win32/html/M_Cauldron_Interception_Extensions_CreateType__1.htm) [![NuGet](https://img.shields.io/nuget/v/Cauldron.BasicInterceptors.svg)](https://www.nuget.org/packages/Cauldron.BasicInterceptors/)
+- [CreateType](https://capgemini.github.io/Cauldron/win32/html/M_Cauldron_Interception_ExtensionsInterception_CreateType__1.htm) [![NuGet](https://img.shields.io/nuget/v/Cauldron.BasicInterceptors.svg)](https://www.nuget.org/packages/Cauldron.BasicInterceptors/)
 - [TimedCacheAttribute](https://github.com/Capgemini/Cauldron/wiki/TimedCache-interceptor) [![NuGet](https://img.shields.io/nuget/v/Capgemini.Cauldron.Win32.Interceptors.svg)](https://www.nuget.org/packages/Capgemini.Cauldron.Win32.Interceptors/)
 ### Interceptor Implementations
 - [ExceptionLoggerAttribute](https://capgemini.github.io/Cauldron/win32/html/T_Cauldron_Core_Interceptors_ExceptionLoggerAttribute.htm) [![NuGet](https://img.shields.io/nuget/v/Capgemini.Cauldron.Win32.Interceptors.svg)](https://www.nuget.org/packages/Capgemini.Cauldron.Win32.Interceptors/)
